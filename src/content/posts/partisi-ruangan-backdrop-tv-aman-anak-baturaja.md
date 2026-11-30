@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Partisi Ruangan dan Backdrop TV yang Aman untuk Anak Kecil"
 description: "Partisi gagal bukan karena modelnya, tetapi karena salah mengenali masalah. Panduan memilih bahan, menyembunyikan kabel, dan mengamankan tepi."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
   - question: "Berapa lama pengerjaan backdrop dan partisi?"
     answer: "Sepuluh sampai enam belas hari kerja setelah desain disetujui dan DP masuk. Waktu ini belum termasuk antrean musim ramai dan belum termasuk pekerjaan listrik yang mungkin harus diselesaikan lebih dulu."
 heroImage: "/images/blog/partisi-ruangan-backdrop-tv-aman-anak-baturaja.webp"
+pubDate: 2026-11-30
 ---
 
 Partisi yang gagal jarang gagal karena modelnya jelek. Ia gagal karena dipilih untuk menyelesaikan masalah yang bukan masalah sebenarnya.
