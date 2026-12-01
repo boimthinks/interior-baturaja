@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Pencahayaan Toko yang Membuat Produk Terlihat Layak Dibeli"
 description: "Produk bagus bisa terlihat kusam karena suhu warna lampu yang salah. Panduan memilih lampu rak display, etalase, dan meja kasir tanpa membuat silau."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
   - question: "Berapa lama pengerjaan fit-out toko?"
     answer: "Tiga sampai lima minggu untuk fit-out toko penuh, dihitung setelah desain disetujui dan DP masuk. Pekerjaan bisa dipecah per zona agar toko tetap beroperasi, tetapi durasi totalnya akan lebih panjang dibanding mengerjakan sekaligus."
 heroImage: "/images/blog/pencahayaan-toko-rak-display-etalase-baturaja.webp"
+pubDate: 2026-12-01
 ---
 
 Ada dua toko yang menjual barang serupa dengan harga hampir sama. Yang satu selalu terlihat ramai, yang lain sepi meskipun letaknya hanya beberapa meter lebih jauh. Sering kali yang membedakan bukan harga, bukan juga pelayanan, melainkan cara barangnya terlihat dari depan.
