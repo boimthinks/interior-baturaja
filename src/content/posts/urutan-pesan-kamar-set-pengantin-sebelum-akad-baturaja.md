@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Urutan Pesan Kamar Set Pengantin Sebelum Akad di Baturaja"
 description: "Kamar set sering diputuskan paling akhir padahal paling lama dikerjakan. Urutan pekerjaan, hitungan hari kerja, dan pembagian anggaran yang realistis."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
   - question: "Apakah kamar set bisa dipesan bertahap setelah menikah?"
     answer: "Bisa, dan ini pilihan yang cukup sering diambil. Pola yang paling masuk akal adalah melengkapi lemari dan dipan lebih dulu, lalu menambahkan meja rias dan nakas enam sampai dua belas bulan kemudian. Syaratnya, tata letak dan jalur kabel sudah diputuskan sejak awal agar penambahan tidak menuntut bongkar."
 heroImage: "/images/blog/urutan-pesan-kamar-set-pengantin-sebelum-akad-baturaja.webp"
+pubDate: 2026-12-02
 ---
 
 Kami cukup sering menerima pesanan kamar set dengan tenggat yang sudah mepet. Akad dua minggu lagi, kamar masih kosong, dan lantai baru saja selesai dikerjakan. Dalam kondisi itu, pilihan yang tersisa biasanya sempit.
