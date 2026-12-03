@@ -32,6 +32,21 @@ Total: **60 konten** dalam satu koleksi `src/content/posts/` (dibedakan frontmat
 Prompt gambar ketujuhnya sudah tercatat di `_workflow/inbox-gambar/ANTREAN.md`. Setelah
 gambar di-generate dan di-`sync`, artikel bisa diterbitkan satu per hari lewat `terbit.py`.
 
+### Tujuh draft aktif batch baru (2026-12-04)
+
+| Klaster | Slug | Gambar |
+| --- | --- | --- |
+| Kitchen Set | `backsplash-dan-top-table-granit-kitchen-set-baturaja` | menunggu generate |
+| Lemari & Kamar Set | `ide-lemari-bawah-tangga-multifungsi-baturaja` | menunggu generate |
+| Lemari & Kamar Set | `dipan-custom-laci-tersembunyi-kamar-kecil-baturaja` | menunggu generate |
+| Backdrop & Partisi | `wallpanel-wpc-dan-kisi-kayu-ruang-tamu-baturaja` | menunggu generate |
+| Backdrop & Partisi | `cara-menyembunyikan-kabel-tv-router-backdrop-custom` | menunggu generate |
+| Backdrop & Partisi | `model-sekat-ruangan-mushola-minimalis-rumah` | menunggu generate |
+| Toko & Booth | `booth-pameran-knock-down-instansi-umkm-oku-raya` | menunggu generate |
+
+Ketujuh prompt gambar batch ini sudah tercatat di `_workflow/inbox-gambar/ANTREAN.md`
+dan `heroImage` pada frontmatter sudah menunjuk path lokal sesuai slug.
+
 Lihat [`AGENTS.md`](./AGENTS.md) bagian Alur Kerja Harian untuk aturan lengkapnya.
 
 ## Klaster 1 — Kitchen Set & Area Dapur
