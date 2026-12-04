@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Sekat Ruangan Mushola Minimalis di Dalam Rumah Baturaja"
 description: "Desain sekat ruangan mushola minimalis di dalam rumah Baturaja, membahas privasi arah shalat, sirkulasi udara, penyimpanan mukena, dan biayanya."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
     answer: "Tidak selalu. Rangka partisi dapat dikunci di sisi dinding dan plafon dengan sekrup dan angkur, sementara bagian bawah hanya diberi karet penahan dan perekat silikon agar keramik rumah yang masih baru tidak perlu dibor."
   - question: "Berapa lama pengerjaan sekat mushola custom?"
     answer: "Sekitar sepuluh sampai empat belas hari kerja untuk produksi di workshop dan satu sampai dua hari kerja untuk pemasangan di rumah. Pekerjaan bersih karena modul kisi dipotong dan difinishing lebih dulu di workshop."
+pubDate: 2026-12-05
 ---
 
 Banyak rumah di Baturaja dan sekitarnya tidak memiliki ruang khusus untuk shalat sejak awal dibangun. Pemilik rumah akhirnya membentangkan sajadah di sudut ruang keluarga atau di dekat ruang makan. Saat ada tamu atau anggota keluarga lain berlalu-lalang di depan, kekhusyukan terganggu dan perlengkapan shalat sering terlipat seadanya di kursi.
