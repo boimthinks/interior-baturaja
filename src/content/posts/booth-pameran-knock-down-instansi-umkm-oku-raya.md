@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Booth Pameran Knock-Down untuk Instansi dan UMKM OKU"
 description: "Booth pameran knock-down untuk instansi dan UMKM di OKU Raya, dari rangka hollow, panel HPL, sistem bongkar pasang, sampai simulasi biaya booth."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
     answer: "Untuk booth tiga kali tiga meter, perakitan biasanya dua sampai empat jam dengan dua orang. Booth dengan pencahayaan, videotron, dan rak display lebih lama, sekitar enam sampai delapan jam. Sisakan waktu minimal satu hari sebelum acara untuk uji listrik dan perapian."
   - question: "Apakah booth knock-down bisa dipakai berkali-kali untuk tema acara berbeda?"
     answer: "Bisa, dengan mengganti panel grafis dan aksesori display. Rangka dan modul dasar tetap dipakai, sementara cetakan visual diganti sesuai tema. Ini yang membuat booth knock-down lebih hemat untuk instansi yang rutin ikut pameran."
+pubDate: 2026-12-06
 ---
 
 Setiap tahun, banyak instansi dan UMKM di OKU Raya mengikuti pameran pembangunan, bazar, dan gelar produk. Sebagian besar dari mereka memesan booth baru setiap kali acara, lalu membuangnya setelah selesai karena panel sudah rusak dibongkar paksa. Biaya yang keluar berulang, tetapi hasilnya tidak pernah bisa dipakai lagi.
