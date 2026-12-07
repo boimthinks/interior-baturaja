@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Backsplash dan Top Table Granit untuk Kitchen Set Baturaja"
 description: "Pilihan backsplash dan top table granit untuk kitchen set HPL di Baturaja, membahas noda minyak, sambungan sudut, ketebalan batu, dan biayanya."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
     answer: "Sebaiknya tetap memakai tatakan, meskipun granit jauh lebih tahan panas dibanding HPL atau solid surface. Perubahan suhu mendadak dari panci baru diangkat ke batu yang dingin berisiko membuat retak rambut atau merusak lapisan pelindung."
   - question: "Apakah top table granit bisa dipasang di atas kabinet kitchen set lama?"
     answer: "Bisa, asalkan rangka kabinet lama masih rata dan kuat menahan beban batu. Granit jauh lebih berat dibanding papan HPL. Kami memeriksa kekuatan dinding kabinet dan penyangga sudut sebelum memasang lempengan batu di atasnya."
+pubDate: 2026-12-07
 ---
 
 Kabinet kitchen set bisa bertahan bertahun-tahun, tetapi bagian yang paling cepat terlihat tua adalah meja kerja dan dinding belakang kompor. Minyak goreng menempel di nat keramik, tepi meja kayu mengelupas karena air dari wastafel, dan permukaan meja tergores pisau dapur. Memilih kombinasi backsplash dan top table sejak awal menentukan apakah dapur masih enak dilihat setelah lima tahun dipakai.
