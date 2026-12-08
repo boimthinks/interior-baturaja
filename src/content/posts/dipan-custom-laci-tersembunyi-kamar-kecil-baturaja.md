@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Dipan Custom dengan Laci Tersembunyi untuk Kamar Kecil OKU"
 description: "Dipan custom dengan laci tersembunyi untuk kamar kecil di Baturaja, membahas tinggi rangka, jenis rel, sirkulasi kasur, dan perkiraan biayanya."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
     answer: "Acuan kami Rp1.900.000 sampai Rp2.700.000 per meter persegi bidang tampak untuk lemari custom, dan dipan dihitung sesuai ukuran, jumlah laci, serta jenis rel yang dipakai. Harga final setelah pengukuran dan persetujuan desain."
   - question: "Berapa lama pengerjaan dipan custom?"
     answer: "Sekitar dua sampai tiga minggu setelah ukuran dan desain disetujui, termasuk produksi di workshop dan finishing. Pemasangan di rumah biasanya satu hari karena modul sudah dirakit dan diuji sebelumnya."
+pubDate: 2026-12-08
 ---
 
 Kamar tidur di rumah tipe kecil sering menghadapi dilema yang sama. Kasur sudah memenuhi sebagian besar ruangan, lemari dibutuhkan tetapi tidak ada tempat, dan barang-barang kecil akhirnya menumpuk di atas meja atau di bawah kasur. Solusi yang paling sering dipilih adalah dipan dengan laci penyimpanan.
