@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Lemari Bawah Tangga Multifungsi untuk Rumah Sempit OKU"
 description: "Desain lemari bawah tangga multifungsi untuk rumah sempit di Baturaja, mulai dari rak sepatu, gudang alat, sudut kerja, hingga material tahan lembap."
 category: "Blog"
@@ -20,6 +20,7 @@ faqs:
     answer: "Bagian yang rendah di dekat ujung tangga jauh lebih nyaman memakai laci tarik penuh daripada pintu ayun. Dengan laci tarik, barang di sudut paling dalam bisa ditarik keluar tanpa membungkuk ke dalam kolong. Bagian yang tinggi bisa memakai pintu ayun atau pintu geser."
   - question: "Berapa lama pengerjaan lemari bawah tangga custom?"
     answer: "Sekitar dua sampai tiga minggu dari pengukuran akhir dan persetujuan desain sampai pemasangan selesai di rumah. Karena kemiringan tangga berbeda di setiap rumah, pembuatan pola di workshop memerlukan waktu sedikit lebih teliti."
+pubDate: 2026-12-09
 ---
 
 Ruang di bawah tangga sering berakhir sebagai tempat menumpuk kardus, sapu, kipas angin rusak, dan barang yang belum sempat dibuang. Tanpa penutup, area itu membuat ruang keluarga tampak berantakan. Dengan penutup seadanya, debu dan kecoa mudah bersarang di sudut yang sulit dijangkau.

@@ -47,6 +47,23 @@ gambar di-generate dan di-`sync`, artikel bisa diterbitkan satu per hari lewat `
 Ketujuh prompt gambar batch ini sudah tercatat di `_workflow/inbox-gambar/ANTREAN.md`
 dan `heroImage` pada frontmatter sudah menunjuk path lokal sesuai slug.
 
+### Tiga draft aktif batch baru (2026-12-09)
+
+| Klaster | Judul | Slug | Gambar |
+| --- | --- | --- | --- |
+| Lemari & Kamar Set | Desain Walk-In Closet Minimalis Pintu Kaca dan LED Baturaja | `desain-walk-in-closet-minimalis-pintu-kaca-led-baturaja` | menunggu generate |
+| Backdrop & Partisi | Partisi Gypsum atau Multipleks HPL untuk Rumah di Baturaja | `perbandingan-partisi-gypsum-vs-multipleks-hpl-baturaja` | menunggu generate |
+| Toko & Booth | Standar Rak Display dan Meja Racik Apotek Kosmetik Baturaja | `standar-rak-display-meja-racik-apotek-kosmetik-baturaja` | menunggu generate |
+
+Status penulisan (diperbarui 2026-12-09):
+
+- [x] `desain-walk-in-closet-minimalis-pintu-kaca-led-baturaja` (Klaster 2, butir 17)
+- [x] `perbandingan-partisi-gypsum-vs-multipleks-hpl-baturaja` (Klaster 3, butir 33)
+- [x] `standar-rak-display-meja-racik-apotek-kosmetik-baturaja` (Klaster 4, butir 41)
+
+Ketiga draft memakai `pubDate` kosong dan `draft: true`, menunggu gambar lalu
+`terbit.py`. Prompt gambar sudah tercatat di `_workflow/inbox-gambar/ANTREAN.md`.
+
 Lihat [`AGENTS.md`](./AGENTS.md) bagian Alur Kerja Harian untuk aturan lengkapnya.
 
 ## Klaster 1 — Kitchen Set & Area Dapur
