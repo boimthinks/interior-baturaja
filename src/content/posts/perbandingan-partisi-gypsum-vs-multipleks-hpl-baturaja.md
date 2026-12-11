@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Partisi Gypsum atau Multipleks HPL untuk Rumah di Baturaja"
 description: "Perbandingan partisi gypsum dan multipleks HPL untuk rumah di Baturaja: kekuatan, akustik, kelembapan, biaya, dan cara perawatannya."
 category: "Blog"
@@ -21,6 +21,7 @@ faqs:
     answer: "Partisi multipleks HPL yang diproduksi di workshop biasanya dipasang satu sampai dua hari setelah material tiba. Partisi gypsum di lokasi memerlukan tiga sampai lima hari karena rangka, penutupan, kompon, dan pengecatan dilakukan bertahap."
   - question: "Bisakah partisi digabung dengan backdrop TV?"
     answer: "Bisa dan sering kami kerjakan. Backdrop TV memakai rangka multipleks sebagai dudukan televisi, lalu partisi di sisinya memakai panel ringan. Kabel TV dan lampu disalurkan di dalam rongga yang sama agar tidak terlihat."
+pubDate: 2026-12-11
 ---
 
 Pertanyaan ini muncul hampir setiap kali kami survei rumah yang ingin memisahkan ruang tamu dan ruang keluarga. Pemilik rumah biasanya sudah melihat dua referensi: sekat gypsum yang rapi menempel plafon, dan partisi kayu berlapis HPL dengan rak display. Keduanya terlihat bagus di foto, tetapi berperilaku sangat berbeda setelah dipakai dua tahun.
