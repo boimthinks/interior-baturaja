@@ -148,6 +148,20 @@ Lihat [`AGENTS.md`](./AGENTS.md) bagian Alur Kerja Harian untuk aturan lengkapny
 
 ---
 
+## Batch Draft Desember 2026 (4 Artikel)
+
+| Klaster | Judul | Kategori | File.md | Status |
+| --- | --- | --- | --- | --- |
+| Edukasi & Material | Multipleks, Blockboard, dan MDF untuk Furnitur di Baturaja | Blog | `multipleks-blockboard-mdf-furnitur-baturaja.md` | draf |
+| Interior Kantor & Instansi | Interior Mess dan Kantor Kontraktor Tambang Tanjung Enim | Blog | `interior-mess-karyawan-kantor-tambang-tanjung-enim.md` | draf |
+| Edukasi & Material | Tahapan Pesan Interior Custom: Survei sampai Garansi | Blog | `tahapan-pemesanan-interior-custom-survei-garansi.md` | draf |
+| Kitchen Set | Memilih Engsel Soft Close dan Rel Laci untuk Dapur Baturaja | Blog | `tips-memilih-engsel-soft-close-rel-laci-dapur.md` | draf |
+
+Keempat draft memakai `draft: true` tanpa `pubDate` (mengikuti pola project ini) dan
+`heroImage` lokal sesuai slug. Prompt gambar tercatat di `_workflow/inbox-gambar/ANTREAN.md`.
+
+---
+
 ## Regenerate setelah menambah konten
 `scripts/generate-og.mjs` otomatis membuat OG image per artikel saat `npm run build`.
 Tidak perlu mendaftarkan file secara manual.
