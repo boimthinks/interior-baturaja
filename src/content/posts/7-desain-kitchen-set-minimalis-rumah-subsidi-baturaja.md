@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "7 Desain Kitchen Set Minimalis Rumah Subsidi Baturaja"
 description: "Tujuh susunan kitchen set minimalis untuk rumah subsidi tipe 36 di Baturaja, lengkap dengan ukuran, material, biaya, dan durasi pengerjaan."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Acuan kami Rp1.800.000 sampai Rp2.600.000 per meter lari untuk multipleks 18 milimeter dengan HPL Taco dan engsel soft-close. Versi PVC board berada di Rp2.500.000 sampai Rp3.200.000 per meter lari. Harga bergantung ukuran, material, dan aksesori."
   - question: "Berapa lama pembuatan kitchen set untuk rumah subsidi?"
     answer: "Sekitar empat belas sampai dua puluh satu hari kerja sejak desain dan DP disepakati, ditambah satu hari pemasangan di rumah. Antrean menjelang akhir tahun bisa menambah waktu, jadi sebaiknya pesan sebelum musim ramai."
+pubDate: 2026-12-14
 ---
 
 Rumah subsidi tipe 36 di Baturaja biasanya punya dapur yang mirip satu sama lain. Ruangnya memanjang di belakang, lebar sekitar 1,5 meter, dengan pintu belakang di satu ujung dan jendela kecil di atas wastafel. Pemilik sering datang ke workshop membawa foto kitchen set huruf U dari internet, padahal dapurnya hanya cukup untuk satu baris kabinet.
