@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Desain Kamar Tidur Anak Custom dengan Tempat Tidur Tingkat"
 description: "Panduan desain kamar tidur anak custom dengan tempat tidur tingkat di Baturaja, dari ukuran aman, material, penyimpanan, hingga biayanya."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Multipleks 18 milimeter berlapis HPL dengan tepi ditutup profil PVC atau aluminium. Hindari permukaan kaca terbuka, sudut tajam tanpa radius, dan cat berbahan pelarut kuat. Untuk kamar yang lembap, bagian bawah lemari memakai PVC board."
   - question: "Berapa biaya dan waktu pembuatan kamar anak custom di Baturaja?"
     answer: "Acuan kami Rp1.900.000 sampai Rp2.700.000 per meter persegi untuk lemari dan kabinet. Rangka tempat tidur tingkat dihitung terpisah dalam RAB sesuai ukuran dan model. Durasi kamar set lengkap sekitar delapan belas sampai dua puluh lima hari kerja sejak desain disetujui."
+pubDate: 2026-12-16
 ---
 
 Kamar anak di rumah tipe 36 sering menjadi ruang yang paling cepat berubah. Saat anak masih kecil, isinya kasur, mainan, dan satu lemari plastik. Lima tahun kemudian, barangnya bertambah: buku, seragam, sepeda lipat, dan laptop sekolah. Orang tua lalu membeli lemari baru, memindahkan kasur, dan ruangan tetap terasa sempit.
