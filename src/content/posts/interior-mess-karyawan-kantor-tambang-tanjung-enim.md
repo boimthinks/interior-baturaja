@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Interior Mess dan Kantor Kontraktor Tambang Tanjung Enim"
 description: "Menata interior mess karyawan dan kantor kontraktor tambang di Tanjung Enim: material tahan penghuni bergantian, rak berbagi, dan perawatan mingguan."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Badan multipleks 18 milimeter dengan pintu HPL dan engsel heavy duty. Hindari pintu MDF karena sudut pintu mudah rusak saat dibanting. Untuk area basah seperti kamar mandi bersama, gunakan PVC board."
   - question: "Bagaimana mengatur perawatan furnitur mess agar tidak cepat rusak?"
     answer: "Buat jadwal pemeriksaan bulanan untuk engsel, rel, dan angkur tempat tidur. Perbaikan kecil yang ditunda akan berkembang menjadi kerusakan besar karena dipakai puluhan orang setiap hari."
+pubDate: 2026-12-17
 ---
 
 Perusahaan kontraktor tambang di Tanjung Enim biasanya tidak kekurangan tenaga kerja. Yang sering kurang adalah tempat tinggal yang layak untuk kru shift. Mess dibangun cepat, diisi furnitur seadanya, lalu dipakai bergantian tanpa pernah diperbaiki sampai rusak parah.
