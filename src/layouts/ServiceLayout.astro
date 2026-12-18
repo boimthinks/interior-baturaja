@@ -15,7 +15,6 @@ import {
   websiteSchema,
   serviceSchema,
   breadcrumbSchema,
-  faqSchema,
 } from '../lib/schema';
 import { readingTime, primaryCategory, type Post } from '../lib/content';
 
@@ -39,7 +38,6 @@ const schemaGraph = [
   websiteSchema(),
   serviceSchema(service, url),
   breadcrumbSchema(breadcrumbItems),
-  faqSchema(service.faqs, url),
 ];
 ---
 

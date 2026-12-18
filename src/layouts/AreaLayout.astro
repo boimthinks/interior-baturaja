@@ -14,7 +14,6 @@ import {
   websiteSchema,
   areaServiceSchema,
   breadcrumbSchema,
-  faqSchema,
 } from '../lib/schema';
 import { readingTime, primaryCategory, type Post } from '../lib/content';
 
@@ -38,7 +37,6 @@ const schemaGraph = [
   websiteSchema(),
   areaServiceSchema(area, url),
   breadcrumbSchema(breadcrumbItems),
-  faqSchema(area.faqs, url),
 ];
 
 const focusServices = area.serviceFocus

@@ -6,7 +6,7 @@ import GoogleSourcePreferences from '../components/GoogleSourcePreferences.astro
 import JsonLd from '../components/JsonLd.astro';
 import { SITE, waLink, formatDate } from '../config/site';
 import { SERVICES } from '../data/services';
-import { articleSchema, breadcrumbSchema, faqSchema, businessSchema, organizationSchema, websiteSchema } from '../lib/schema';
+import { articleSchema, breadcrumbSchema, businessSchema, organizationSchema, websiteSchema } from '../lib/schema';
 import { readingTime, primaryCategory, type Post } from '../lib/content';
 
 interface Heading {
@@ -44,7 +44,6 @@ const schemaGraph = [
   websiteSchema(),
   articleSchema(post, url),
   breadcrumbSchema(breadcrumbItems),
-  ...(d.faqs.length ? [faqSchema(d.faqs, url)] : []),
 ];
 ---
 

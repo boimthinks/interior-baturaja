@@ -214,8 +214,10 @@ export function articleSchema(post: Post, url: string) {
     dateModified: (post.data.updatedDate ?? post.data.pubDate ?? new Date()).toISOString(),
     author: {
       '@type': 'Organization',
+      '@id': `${SITE.domain}/#tim-redaksi`,
       name: post.data.author,
       url: SITE.domain,
+      parentOrganization: { '@id': ORG_ID },
     },
     publisher: { '@id': ORG_ID },
     keywords: post.data.targetKeywords.join(', '),
@@ -242,18 +244,6 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
       position: i + 1,
       name: it.name,
       item: it.url,
-    })),
-  };
-}
-
-export function faqSchema(faqs: { question: string; answer: string }[], url: string) {
-  return {
-    '@type': 'FAQPage',
-    '@id': `${url}#faq`,
-    mainEntity: faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: { '@type': 'Answer', text: f.answer },
     })),
   };
 }

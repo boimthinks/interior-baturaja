@@ -13,7 +13,6 @@ import {
   businessSchema,
   organizationSchema,
   websiteSchema,
-  faqSchema,
   itemListSchema,
 } from '../lib/schema';
 
@@ -57,7 +56,6 @@ const schema = [
   businessSchema(),
   organizationSchema(),
   websiteSchema(),
-  faqSchema(homeFaqs, SITE.domain + '/'),
   itemListSchema(
     SERVICES.map((s) => ({ name: s.shortTitle, url: new URL(`/layanan/${s.slug}/`, SITE.domain).href })),
     SITE.domain + '/'
