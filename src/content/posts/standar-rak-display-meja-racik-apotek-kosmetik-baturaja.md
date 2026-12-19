@@ -87,6 +87,13 @@ Sediakan ruang khusus untuk produk yang mendekati kedaluwarsa. Rak bertanda warn
 
 Kosmetik yang memiliki tester sebaiknya diletakkan di ujung rak agar pembeli tidak menghalangi lorong. Sediakan tisu dan wadah sampah kecil di dekat tester. Detail kecil ini mengurangi risiko produk bersentuhan tangan pembeli.
 
+| Elemen | Ukuran yang disarankan | Acuan biaya | Catatan |
+|---|---|---|---|
+| Rak display apotek dan kosmetik | Tinggi 150 sampai 180 cm, dalam 30 sampai 35 cm, jarak tingkat 28 sampai 35 cm | Rp1.500.000 sampai Rp2.300.000 per meter persegi | Bahan multipleks 18 mm berlapis HPL, lima tingkat masih terjangkau tanpa tangga |
+| Rak dinding gondola | Rak gondola tengah 120 sampai 140 cm | Rp1.600.000 sampai Rp2.500.000 per meter lari | Memakai rangka besi hollow bila menahan beban berat |
+| Meja racik | Tinggi 85 sampai 90 cm, panjang 120 sampai 150 cm | Rp1.800.000 sampai Rp2.600.000 per meter lari | Permukaan HPL terang, sambungan rapat, laci alat terpisah dari laci dokumen |
+| Renovasi interior toko keseluruhan | Mengikuti luas toko | Rp1.500.000 sampai Rp2.800.000 per meter persegi | Mencakup rak display, kasir, plafon, dan pencahayaan |
+
 ## Perkiraan biaya dan cara menghitungnya
 
 Acuan kami untuk rak display apotek dan kosmetik berada di kisaran Rp1.500.000 sampai Rp2.300.000 per meter persegi, tergantung jumlah tingkat, kaca, dan pencahayaan. Rak dinding gondola di kisaran Rp1.600.000 sampai Rp2.500.000 per meter lari.

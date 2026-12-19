@@ -50,6 +50,12 @@ Ada dua jenis kisi yang umum dipakai. Kisi kayu asli memakai bilah dari kayu ker
 
 Untuk area dekat jendela yang sering terkena hujan, kisi WPC lebih aman. Kayu asli yang tidak terlindungi bisa melengkung dan warnanya pudar dalam beberapa tahun.
 
+| Material | Karakter | Kelebihan | Perawatan dan catatan |
+|---|---|---|---|
+| Wallpanel WPC | Campuran serbuk kayu dan plastik, profil gelombang atau fluted lebar 16 sampai 20 cm | Tidak menyerap air, tidak dimakan rayap, mudah dilap kain lembap | Debu di lekukan disikat lembut setiap beberapa bulan |
+| Kisi kayu asli | Bilah kayu keras yang difinishing | Tekstur dan aroma lebih hangat, cocok untuk ruang ber-AC | Finishing diperbarui setiap dua sampai tiga tahun, lebih rentan di dekat jendela yang terkena hujan |
+| Kisi WPC | Bilah komposit menyerupai kayu | Tahan lembap dan tidak perlu difinishing ulang, aman untuk area dekat jendela | Cukup dibersihkan berkala, tidak melengkung seperti kayu tanpa perlindungan |
+
 ## Kombinasi dengan backdrop TV dan partisi
 
 Wallpanel dan kisi kayu paling sering dipakai sebagai backdrop TV. Bidang di belakang televisi diberi tekstur, lalu ditambah rak gantung atau credenza yang menyatu. Kombinasi ini membuat TV tidak tampak menempel di dinding kosong.
