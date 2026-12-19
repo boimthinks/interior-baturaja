@@ -21,6 +21,7 @@ faqs:
   - question: "Apakah booth knock-down bisa dipakai berkali-kali untuk tema acara berbeda?"
     answer: "Bisa, dengan mengganti panel grafis dan aksesori display. Rangka dan modul dasar tetap dipakai, sementara cetakan visual diganti sesuai tema. Ini yang membuat booth knock-down lebih hemat untuk instansi yang rutin ikut pameran."
 pubDate: 2026-12-06
+updatedDate: 2026-12-20
 ---
 
 Setiap tahun, banyak instansi dan UMKM di OKU Raya mengikuti pameran pembangunan, bazar, dan gelar produk. Sebagian besar dari mereka memesan booth baru setiap kali acara, lalu membuangnya setelah selesai karena panel sudah rusak dibongkar paksa. Biaya yang keluar berulang, tetapi hasilnya tidak pernah bisa dipakai lagi.
@@ -38,6 +39,13 @@ Untuk UMKM yang sering berpindah bazar, booth knock-down kecil dengan roda dan p
 ## Konstruksi rangka dan panel
 
 Rangka booth memakai hollow besi dengan ketebalan yang dihitung sesuai lebar panel. Untuk booth tiga kali tiga meter, rangka biasanya dibagi menjadi beberapa modul dinding dan satu modul rangka atap ringan.
+
+| Bagian | Material | Fungsi |
+|---|---|---|
+| Rangka | Hollow besi, dibagi modul dinding dan modul atap ringan | Menahan panel dan atap |
+| Panel dinding | Multipleks berlapis HPL atau papan ringan dengan cetakan grafis | Tampilan yang rapi dan mudah diganti temanya |
+| Pelindung tepi panel | Profil aluminium | Melindungi tepi agar tidak rusak saat ditumpuk |
+| Sambungan | Baut, kunci putar, atau konektor tanpa alat berat | Bongkar pasang cepat di lokasi berbeda |
 
 Panel dinding memakai multipleks berlapis HPL untuk tampilan yang rapi, atau papan ringan dengan cetakan grafis untuk kebutuhan visual yang berubah-ubah. Bagian tepi panel dilindungi profil aluminium agar tidak rusak saat ditumpuk.
 

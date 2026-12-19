@@ -19,6 +19,7 @@ faqs:
   - question: "Apakah stopkontak perlu ditambah saat memasang backdrop TV?"
     answer: "Sangat disarankan. Satu titik stopkontak di belakang TV sering tidak cukup untuk televisi, router, soundbar, dan pengisi daya. Tambahkan stopkontak di dalam rongga backdrop yang mudah dijangkau agar tidak perlu menggunakan colokan bertumpuk."
 pubDate: 2026-12-04
+updatedDate: 2026-12-20
 ---
 
 Ruang tamu yang rapi sering terlihat berantakan hanya karena satu hal: kabel. Kabel TV menggantung di dinding, adaptor router berserakan di lantai, dan kabel soundbar melingkar di belakang meja. Perabot sudah bagus, dinding sudah dicat ulang, tetapi mata tamu langsung tertuju ke kabel yang tidak beraturan.
@@ -62,6 +63,13 @@ Jangan menumpuk colokan bertumpuk di satu stopkontak. Selain berisiko panas, tum
 ## Merapikan kabel yang tidak bisa ditanam
 
 Tidak semua rumah bisa membongkar dinding atau memasang backdrop. Untuk kondisi ini, ada beberapa cara yang tetap rapi.
+
+| Cara merapikan | Kelebihan | Keterbatasan |
+|---|---|---|
+| Jalur kabel di rongga backdrop | Kabel tidak terlihat, jalur bisa dicadangkan | Hanya bisa saat backdrop dipasang atau dibongkar |
+| Pelindung list profil di dinding | Cepat, tidak merusak dinding | Masih menonjol di permukaan dinding |
+| Selubung vertikal dari televisi ke lantai | Bisa dicat dan dipotong sesuai panjang | Cocok untuk kabel yang turun deras, bukan kabel menyamping |
+| Pengikat velcro di belakang meja | Mudah dibuka saat perangkat diganti | Kabel tetap terlihat saat meja tidak menutup |
 
 Pelindung kabel berbentuk list profil bisa ditempel di dinding dengan warna senada cat. Kabel dirapikan di dalamnya, lalu ditutup. Cara ini cepat dan tidak merusak dinding.
 

@@ -17,6 +17,7 @@ faqs:
   - question: "Berapa jarak ideal antara lemari dan dinding?"
     answer: "Sekitar 3 sampai 5 sentimeter agar udara bisa mengalir. Kalau tidak memungkinkan, pasang lapisan penahan uap di belakang lemari dan biarkan celah di bagian atas terbuka."
 pubDate: 2026-11-24
+updatedDate: 2026-12-20
 ---
 
 Musim hujan di Sumatera Selatan membawa perubahan yang cepat. Pagi terasa dingin dan lembap, siang panas, sore hujan lagi. Pergantian seperti ini membuat uap air masuk-keluar ruangan terus-menerus, dan lemari yang menempel rapat di dinding menjadi salah satu tempat pertama yang menunjukkannya.
@@ -54,6 +55,12 @@ Bagian ini yang paling menentukan, karena setelah lemari terpasang, pilihannya m
 **Beri jarak dari dinding.** Kami biasanya menyisakan 3 sampai 5 sentimeter di belakang lemari. Untuk lemari full plafon, celah itu ditutup panel atas berlubang agar tidak terlihat dari depan tetapi udara tetap bisa lewat.
 
 **Pilih material sesuai lokasi.** Untuk dinding yang berbatasan dengan kamar mandi, rumah panggung, atau area dekat Danau Ranau, bagian badan lemari yang dekat lantai sebaiknya memakai PVC board 18mm. PVC tidak menyerap air, jadi tidak menjadi media jamur. Bagian atas tetap multipleks 18mm karena lebih kuat menahan beban gantungan.
+
+| Material | Perilaku terhadap kelembapan | Posisi pemakaian | Catatan |
+|---|---|---|---|
+| Multipleks 18 mm | Menyerap uap lewat tepi yang terbuka | Bagian atas dan rak gantungan | Kuat menahan beban, wajib dilapisi edging di semua tepi |
+| PVC board 18 mm | Tidak menyerap air | Bagian bawah, dinding berbatasan kamar mandi, rumah panggung | Tidak menjadi media jamur |
+| Particle board | Cepat menggelembung saat terkena air | Tidak disarankan | Bukan pengganti multipleks di area lembap |
 
 **Tutup semua tepi potongan.** Edging PVC di seluruh tepi papan, termasuk tepi yang tersembunyi di dalam. Ini pekerjaan yang tidak terlihat, tetapi menentukan umur lemari.
 

@@ -20,6 +20,7 @@ faqs:
   - question: "Berapa biaya dan waktu pembuatan kamar anak custom di Baturaja?"
     answer: "Acuan kami Rp1.900.000 sampai Rp2.700.000 per meter persegi untuk lemari dan kabinet. Rangka tempat tidur tingkat dihitung terpisah dalam RAB sesuai ukuran dan model. Durasi kamar set lengkap sekitar delapan belas sampai dua puluh lima hari kerja sejak desain disetujui."
 pubDate: 2026-12-16
+updatedDate: 2026-12-20
 ---
 
 Kamar anak di rumah tipe 36 sering menjadi ruang yang paling cepat berubah. Saat anak masih kecil, isinya kasur, mainan, dan satu lemari plastik. Lima tahun kemudian, barangnya bertambah: buku, seragam, sepeda lipat, dan laptop sekolah. Orang tua lalu membeli lemari baru, memindahkan kasur, dan ruangan tetap terasa sempit.
@@ -33,6 +34,12 @@ Kamar dengan luas di bawah dua belas meter persegi dan dihuni dua anak biasanya 
 Tempat tidur tingkat juga masuk akal bila plafon cukup tinggi. Rumah subsidi di Baturaja umumnya berplafon 260 sampai 280 sentimeter. Dengan plafon 280 sentimeter, kasur atas masih menyisakan sekitar 90 sentimeter ke plafon, cukup untuk duduk tanpa kepala menyentuh langit-langit.
 
 Sebaliknya, kamar dengan luas di atas empat belas meter persegi lebih baik memakai dua kasur terpisah atau dipan dengan laci. Tempat tidur tingkat di kamar yang lega hanya menambah kesan penuh dan menyulitkan perawatan kasur atas.
+
+| Solusi | Cocok untuk | Kebutuhan ruang | Catatan |
+|---|---|---|---|
+| Tempat tidur tingkat | Kamar di bawah 12 meter persegi untuk dua anak, plafon 260 sampai 280 sentimeter | Kasur 90 kali 200 atau 100 kali 200 sentimeter, sisa minimal 90 sentimeter ke plafon | Tangga, pagar pengaman, dan pencahayaan harus direncanakan |
+| Dua kasur terpisah | Kamar di atas 14 meter persegi | Dua kasur berdampingan memakan lebar hampir dua meter | Lebih mudah dirawat, tetapi menyisakan sedikit ruang lemari |
+| Dipan dengan laci | Kamar di atas 14 meter persegi | Satu bidang kasur dan ruang tarik laci di bawahnya | Sirkulasi udara bawah perlu diperhatikan |
 
 ## Ukuran dan pengaman yang tidak boleh ditawar
 

@@ -20,6 +20,7 @@ faqs:
   - question: "Berapa lama pembuatan kitchen set untuk rumah subsidi?"
     answer: "Sekitar empat belas sampai dua puluh satu hari kerja sejak desain dan DP disepakati, ditambah satu hari pemasangan di rumah. Antrean menjelang akhir tahun bisa menambah waktu, jadi sebaiknya pesan sebelum musim ramai."
 pubDate: 2026-12-14
+updatedDate: 2026-12-20
 ---
 
 Rumah subsidi tipe 36 di Baturaja biasanya punya dapur yang mirip satu sama lain. Ruangnya memanjang di belakang, lebar sekitar 1,5 meter, dengan pintu belakang di satu ujung dan jendela kecil di atas wastafel. Pemilik sering datang ke workshop membawa foto kitchen set huruf U dari internet, padahal dapurnya hanya cukup untuk satu baris kabinet.
@@ -73,6 +74,12 @@ Panjang modul sebaiknya tidak lebih dari 60 sentimeter untuk pintu swing. Pintu 
 ## Biaya dan waktu pengerjaan
 
 Acuan biaya kitchen set multipleks 18 milimeter dengan HPL Taco dan engsel soft-close berada di Rp1.800.000 sampai Rp2.600.000 per meter lari. Versi PVC board Rp2.500.000 sampai Rp3.200.000 per meter lari. Angka itu belum termasuk top table granit, yang dihitung terpisah Rp1.400.000 sampai Rp2.100.000 per meter lari.
+
+| Komponen | Kisaran biaya per meter lari | Keterangan |
+|---|---|---|
+| Kitchen set multipleks 18 mm + HPL Taco | Rp1.800.000 sampai Rp2.600.000 | Pilihan umum, kuat dan tahan uap |
+| Kitchen set PVC board | Rp2.500.000 sampai Rp3.200.000 | Untuk area basah, dekat wastafel, atau dinding lembap |
+| Top table granit | Rp1.400.000 sampai Rp2.100.000 | Dihitung terpisah dari kabinet |
 
 Rincian harga per meter untuk beberapa model sudah kami tulis di artikel [harga kitchen set per meter di Baturaja](/blog/harga-kitchen-set-per-meter-baturaja/). Di sana dijelaskan bagian mana yang masuk hitungan meter lari dan bagian mana yang dihitung per unit.
 

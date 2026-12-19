@@ -22,6 +22,7 @@ faqs:
   - question: "Apakah walk-in closet bisa dibuat tanpa membongkar kamar mandi di dalam kamar?"
     answer: "Bisa. Kami mengukur jalur pipa dan posisi pintu kamar mandi lebih dulu, lalu menempatkan rak pada dinding yang kering. Bila dinding berbagi dengan kamar mandi, panel belakang diberi jarak dan lapisan pelindung agar tidak menyerap uap."
 pubDate: 2026-12-09
+updatedDate: 2026-12-20
 ---
 
 Walk-in closet sering dibayangkan sebagai ruangan besar dengan cermin selebar dinding dan lampu sorot di mana-mana. Kenyataannya, banyak rumah di Baturaja hanya punya sisa ruang selebar satu meter di dekat kamar mandi, dan itu pun dipakai untuk menjemur handuk. Kabar baiknya, ruang sekecil itu masih bisa diubah menjadi area berpakaian yang rapi asalkan ukuran rak, jalur gerak, dan ventilasinya dihitung jujur sejak awal.
@@ -33,6 +34,13 @@ Yang membuat walk-in closet berhasil bukan luas ruangan, melainkan urutan penyim
 Patokan sederhana yang kami pakai di lapangan: ruang kosong minimal 1,6 kali 1,8 meter dengan satu sisi untuk rak dan satu sisi untuk berdiri. Di bawah ukuran itu, orang dewasa akan kesulitan membuka laci penuh atau berjongkok mengambil sepatu. Ruang 1,6 kali 1,8 meter masih bisa memuat rak dua sisi dangkal, asalkan pintunya geser dan tidak ada pintu kamar mandi yang membuka ke dalam.
 
 Kamar utama tipe 36 di perumahan Baturaja umumnya berukuran tiga kali tiga meter. Memaksakan walk-in closet di kamar seperti itu berarti kasur harus dipindah dan ruang gerak di sisi tempat tidur habis. Untuk ukuran kamar tersebut, [lemari pakaian custom full plafon](/blog/harga-lemari-pakaian-custom-hpl-full-plafon-baturaja/) lebih proporsional karena tidak memakan satu ruangan penuh.
+
+| Aspek | Walk-in closet | Lemari pakaian full plafon |
+|---|---|---|
+| Ruang yang dibutuhkan | Sisa ruang minimal 1,6 kali 1,8 meter | Menempel dinding, tidak memakan ruang kamar |
+| Cocok untuk | Kamar yang punya ruang sisa tidak terpakai | Kamar tipe 36 berukuran 3 kali 3 meter |
+| Kisaran biaya | Rp2.300.000 sampai Rp3.000.000 per meter persegi | Rp2.200.000 sampai Rp2.700.000 per meter persegi untuk lemari sliding |
+| Kelebihan | Rak terbuka, pakaian mudah dilihat, bisa memakai pintu kaca | Kasur dan ruang gerak tetap lega, perawatan lebih sederhana |
 
 Walk-in closet masuk akal bila tiga syarat ini terpenuhi: ada ruang sisa yang memang tidak terpakai, plafon cukup tinggi untuk rak atas, dan ada jalur udara dari jendela atau ventilasi. Kalau salah satu tidak ada, hasilnya cenderung pengap dan berdebu, dua hal yang paling sering dikeluhkan pemilik rumah setelah closet selesai.
 
