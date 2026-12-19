@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Tahapan Pesan Interior Custom: Survei sampai Garansi"
 description: "Tahapan memesan interior custom di Baturaja dari survei, gambar kerja, produksi workshop, hingga serah terima dan klaim garansi. Ini urutan yang wajar."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Garansi mencakup konstruksi sambungan, penyetelan engsel dan rel, serta kerusakan akibat pemasangan. Yang tidak ditanggung adalah kerusakan akibat air masuk karena pemasangan tidak sesuai gambar, benturan, atau pemakaian yang tidak wajar."
   - question: "Bisakah memesan hanya sebagian, misalnya kabinet bawah saja?"
     answer: "Bisa. Namun kabinet bawah dan atas sebaiknya dirancang bersama agar garis atas, kedalaman, dan posisi handle sejajar. Memesan terpisah biasanya menghasilkan selisih garis yang terlihat jelas saat terpasang."
+pubDate: 2026-12-20
 ---
 
 Membeli furnitur dari toko berarti mengambil barang yang sudah jadi. Memesan interior custom berarti membeli proses. Karena itu, pemilik rumah perlu tahu tahapan yang akan dilalui, siapa yang mengerjakan apa, dan kapan uang dibayarkan.
