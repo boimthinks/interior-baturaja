@@ -1,6 +1,6 @@
 ---
 title: "Desain Interior Kafe dan Coffee Shop Hemat Budget Baturaja"
-description: "Panduan interior kafe dan coffee shop hemat budget di Baturaja: prioritas belanja bar counter dan etalase roti, simulasi RAB, material awet, serta build-out bertahap."
+description: "Panduan interior kafe dan coffee shop hemat budget di Baturaja: prioritas belanja bar counter, etalase roti, simulasi RAB, material awet, build-out bertahap."
 pubDate: 2026-11-22
 heroImage: "/images/blog/desain-interior-kafe-bakery-hemat-budget-baturaja.webp"
 category: "Blog"
