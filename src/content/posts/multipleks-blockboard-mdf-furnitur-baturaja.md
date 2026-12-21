@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Multipleks, Blockboard, dan MDF untuk Furnitur di Baturaja"
 description: "Beda multipleks, blockboard, dan MDF untuk furnitur custom di Baturaja: kekuatan sekrup, ketahanan lembap, berat, dan pengaruhnya ke biaya produksi."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Bisa. MDF menyerap air lewat tepi yang tidak tertutup dan mengembang permanen. Rumah dekat sungai atau di area Danau Ranau sebaiknya memakai multipleks dengan lapisan HPL di semua sisi terbuka."
   - question: "Berapa selisih biaya antar tiga material ini?"
     answer: "Selisih harga bahan berkisar 10 sampai 25 persen, tergantung ketebalan dan merek. Namun biaya akhir lebih ditentukan oleh panjang kabinet, jenis HPL, dan hardware yang dipilih, bukan hanya jenis papannya."
+pubDate: 2026-12-21
 ---
 
 Pertanyaan yang paling sering muncul saat survei kitchen set bukan soal warna atau motif. Pertanyaan itu biasanya begini: pakai papan apa? Multipleks, blockboard, atau MDF.
