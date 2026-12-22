@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "Desain Partisi Sliding untuk Rumah dan Ruang Rapat Baturaja"
 description: "Partisi sliding custom untuk rumah dan ruang rapat di Baturaja: pilihan rel, berat panel, peredam suara, dan perawatan agar tetap ringan digeser."
 category: "Blog"
@@ -19,6 +19,7 @@ faqs:
     answer: "Cocok, asalkan panel dikunci saat tidak dipakai dan tidak ada celah yang bisa dijepitkan jari. Pilih panel dengan tepi tertutup profil, hindari kaca tanpa lapisan pengaman, dan pastikan rel atas cukup kuat menahan panel yang ditabrak anak."
   - question: "Berapa lama pembuatan partisi sliding custom di workshop Baturaja?"
     answer: "Sekitar 10 sampai 16 hari kerja setelah desain dan ukuran disetujui. Waktu ini mencakup produksi panel, pemasangan rel, dan uji coba di workshop sebelum dikirim ke lokasi."
+pubDate: 2026-12-23
 ---
 
 Ruang tamu yang sekaligus dipakai sebagai ruang rapat keluarga besar sering menghadapi masalah yang sama. Saat ada tamu, ruangan terasa terbuka dan luas. Saat ada rapat atau acara doa, ruangan itu butuh dipisahkan tanpa merusak tampilan rumah.
