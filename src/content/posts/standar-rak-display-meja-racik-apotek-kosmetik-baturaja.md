@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: "Standar Rak Display dan Meja Racik Apotek Kosmetik Baturaja"
 description: "Panduan rak display dan meja racik untuk apotek dan toko kosmetik di Baturaja: ukuran, pencahayaan, sirkulasi, material, dan biayanya."
 category: "Blog"
@@ -21,7 +21,6 @@ faqs:
     answer: "Bisa. Kami membagi pekerjaan per zona dan memasang di luar jam ramai atau malam hari. Rak diproduksi di workshop, jadi di lokasi hanya ada pekerjaan pemasangan dan penyambungan listrik."
   - question: "Apakah rak obat dan rak kosmetik harus dipisah?"
     answer: "Sebaiknya dipisah, bukan hanya karena aturan, tetapi karena alur pelayanan berbeda. Obat perlu pengawasan dan pencatatan kedaluwarsa, sedangkan kosmetik lebih banyak disentuh pembeli. Pemisahan membuat stok lebih mudah dikontrol dan kasir tidak tertukar."
-pubDate: 2026-12-23
 ---
 
 Apotek dan toko kosmetik punya kesamaan yang jarang disadari: keduanya menjual barang kecil dalam jumlah banyak, dan pembeli sering mengambil sendiri sebelum bertanya. Kalau rak terlalu dalam, produk di baris belakang tidak terlihat dan akhirnya kedaluwarsa. Kalau rak terlalu tinggi, staf harus memanjat untuk mengambil stok, sementara pembeli kesulitan membaca label.
